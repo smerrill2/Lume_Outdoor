@@ -84,6 +84,7 @@ export default function PrivacyPolicyPage() {
               <li>Your property address</li>
               <li>The services you&rsquo;re interested in and any project details or notes you share</li>
               <li>Your preferred time for us to reach you</li>
+              <li>Messages you send us by phone, text, or email</li>
             </PolicyList>
             <p>
               <strong className="font-semibold text-gray-900">Information collected automatically.</strong> When you
@@ -105,14 +106,35 @@ export default function PrivacyPolicyPage() {
               <li>Respond to your inquiry and schedule a consultation or site visit</li>
               <li>Prepare quotes and proposals and deliver the lighting work you hire us for</li>
               <li>Send you a confirmation of your request and follow up about your project</li>
+              <li>Send appointment reminders and follow up on quotes we&rsquo;ve sent you</li>
               <li>Provide maintenance, repair, and warranty service</li>
               <li>Understand how people use our website so we can improve it</li>
               <li>Measure how well our ads perform and show our ads to people likely to be interested in them</li>
             </PolicyList>
             <p>
-              We may contact you by phone, text message, or email about the request you made. You can ask us to stop
-              at any time.
+              We usually reach out by phone or email. We may also text you, as described below. You can ask us to
+              stop contacting you at any time.
             </p>
+          </PolicySection>
+
+          <PolicySection heading="Text messages">
+            <p>
+              If you give us a mobile number, we may text you about your request or the work we&rsquo;re doing for
+              you. That includes appointment reminders, quote follow-ups, and project updates. We send these texts
+              through Jobber, our scheduling and customer management software.
+            </p>
+            <PolicyList>
+              <li>We only text you about your inquiry, quote, or project.</li>
+              <li>How often we text depends on your project. Message and data rates may apply.</li>
+              <li>
+                Reply STOP to any text to stop getting them, or tell us by phone or email. Replying STOP won&rsquo;t
+                cancel any scheduled work.
+              </li>
+              <li>
+                We do not sell or share your mobile number or your consent to receive texts with third parties for
+                their own marketing.
+              </li>
+            </PolicyList>
           </PolicySection>
 
           <PolicySection heading="Facebook and Instagram lead ads">
@@ -135,7 +157,10 @@ export default function PrivacyPolicyPage() {
               that work:
             </p>
             <PolicyList>
-              <li>Customer management and scheduling software (Jobber), used to track requests, quotes, and jobs</li>
+              <li>
+                Customer management and scheduling software (Jobber), used to track requests, quotes, and jobs and to
+                send appointment reminders and text messages
+              </li>
               <li>Website hosting and database providers (Vercel and Supabase)</li>
               <li>Email delivery services (Resend and Google Workspace), used to send and receive messages about your request</li>
               <li>
