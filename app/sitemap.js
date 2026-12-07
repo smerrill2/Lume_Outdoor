@@ -7,7 +7,7 @@ import { serviceAreaTowns } from '@/lib/serviceAreas'
    data the pages are generated from, so new content shows up here automatically. */
 const SITE_ORIGIN = 'https://www.lumeoutdoor.com'
 
-const STATIC_PAGE_PATHS = ['/', '/services', '/service-areas', '/projects', '/blog', '/about', '/consultation']
+const STATIC_PAGE_PATHS = ['/', '/services', '/service-areas', '/projects', '/blog', '/about', '/consultation', '/privacy-policy']
 
 export default function sitemap() {
   const staticPageEntries = STATIC_PAGE_PATHS.map((pagePath) => ({

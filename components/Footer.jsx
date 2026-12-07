@@ -118,7 +118,7 @@ const Footer = () => {
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-sm text-white/45">
           <p>&copy; {currentYear} Lume Outdoor. Brightening nights since 2020.</p>
           <div className="flex items-center gap-6">
-            <a href="#" className="hover:text-white transition-colors duration-300">Privacy Policy</a>
+            <Link href="/privacy-policy" className="hover:text-white transition-colors duration-300">Privacy Policy</Link>
             <a href="#" className="hover:text-white transition-colors duration-300">Terms of Service</a>
             <a href="/sitemap.xml" className="hover:text-white transition-colors duration-300">Sitemap</a>
           </div>
