@@ -4,8 +4,6 @@ import Link from 'next/link';
 const SITE_ORIGIN = 'https://www.lumeoutdoor.com';
 const POLICY_LAST_UPDATED_LABEL = 'December 7, 2026';
 const PRIVACY_CONTACT_EMAIL = 'Drake@lumeoutdoorlighting.com';
-const PRIVACY_CONTACT_PHONE_DISPLAY = '(316) 655-1270';
-const PRIVACY_CONTACT_PHONE_HREF = 'tel:+13166551270';
 
 export const metadata = {
   title: 'Privacy Policy | Lume Outdoor',
@@ -221,10 +219,6 @@ export default function PrivacyPolicyPage() {
               Email{' '}
               <a href={`mailto:${PRIVACY_CONTACT_EMAIL}`} className={inlineLinkClassName}>
                 {PRIVACY_CONTACT_EMAIL}
-              </a>{' '}
-              or call{' '}
-              <a href={PRIVACY_CONTACT_PHONE_HREF} className={inlineLinkClassName}>
-                {PRIVACY_CONTACT_PHONE_DISPLAY}
               </a>
               . We may need to confirm who you are before acting on a request, and we will respond within a
               reasonable time.
@@ -262,11 +256,6 @@ export default function PrivacyPolicyPage() {
               <p>
                 <a href={`mailto:${PRIVACY_CONTACT_EMAIL}`} className={inlineLinkClassName}>
                   {PRIVACY_CONTACT_EMAIL}
-                </a>
-              </p>
-              <p>
-                <a href={PRIVACY_CONTACT_PHONE_HREF} className={inlineLinkClassName}>
-                  {PRIVACY_CONTACT_PHONE_DISPLAY}
                 </a>
               </p>
             </address>
