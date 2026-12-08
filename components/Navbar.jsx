@@ -119,7 +119,7 @@ function Navbar() {
             <Link href="/" className="relative z-10 flex h-full flex-shrink-0 items-center">
               <Image
                 src="/lume-logo-white.svg"
-                alt="Lume Outdoors Logo"
+                alt="Lume Outdoor Lighting Logo"
                 width={930}
                 height={346}
                 priority

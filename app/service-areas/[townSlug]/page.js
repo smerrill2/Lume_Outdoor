@@ -2,6 +2,7 @@ import React from 'react';
 import { notFound } from 'next/navigation';
 import ServiceAreaPage from '@/components/ServiceAreaPage';
 import { buildServiceAreaFaqs, getServiceAreaTown, serviceAreaTowns } from '@/lib/serviceAreas';
+import { localBusinessReference } from '@/lib/businessSchema';
 
 const SITE_ORIGIN = 'https://www.lumeoutdoor.com';
 
@@ -15,8 +16,8 @@ export async function generateMetadata({ params }) {
     };
   }
 
-  const pageTitle = `Landscape Lighting in ${town.name}, KS | Lume Outdoor`;
-  const pageDescription = `Outdoor and landscape lighting design, installation and repair in ${town.name}, Kansas. Free on-site consultation from Lume Outdoor, based in Wichita. Call (316) 655-1270.`;
+  const pageTitle = `Landscape Lighting in ${town.name}, KS | Lume Outdoor Lighting`;
+  const pageDescription = `Outdoor and landscape lighting design, installation and repair in ${town.name}, Kansas. Free on-site consultation from Lume Outdoor Lighting, based in Wichita. Call (316) 655-1270.`;
   const pageUrl = `${SITE_ORIGIN}/service-areas/${town.slug}`;
 
   return {
@@ -59,12 +60,7 @@ export default async function ServiceAreaTownPage({ params }) {
         name: 'Kansas',
       },
     },
-    provider: {
-      '@type': 'LocalBusiness',
-      name: 'Lume Outdoor',
-      url: SITE_ORIGIN,
-      telephone: '+1-316-655-1270',
-    },
+    provider: localBusinessReference,
   };
 
   const breadcrumbSchema = {

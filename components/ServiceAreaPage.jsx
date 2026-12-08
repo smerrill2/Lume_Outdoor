@@ -47,7 +47,7 @@ function ServiceAreaPage({ townSlug }) {
       <section className="relative h-[72svh] min-h-[480px] md:h-[78vh] flex items-end overflow-hidden bg-neutral-950">
         <Image
           src={town.heroImage}
-          alt={`Landscape lighting by Lume Outdoor in ${town.heroImageLocation}`}
+          alt={`Landscape lighting by Lume Outdoor Lighting in ${town.heroImageLocation}`}
           fill
           priority
           sizes="100vw"

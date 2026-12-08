@@ -27,11 +27,11 @@ const inter = Inter({
 })
 
 export const metadata = {
-  title: 'Lume Outdoor - Premium Outdoor Lighting Solutions',
+  title: 'Lume Outdoor Lighting | Landscape Lighting in Wichita, KS',
   description: 'Transform your outdoor space with professional landscape lighting. Expert design, installation, and maintenance in Wichita, KS and surrounding areas.',
   keywords: ['outdoor lighting', 'landscape lighting', 'Wichita lighting', 'residential lighting', 'commercial lighting'],
-  authors: [{ name: 'Lume Outdoor' }],
-  creator: 'Lume Outdoor',
+  authors: [{ name: 'Lume Outdoor Lighting' }],
+  creator: 'Lume Outdoor Lighting',
   viewport: 'width=device-width, initial-scale=1.0, viewport-fit=cover',
   themeColor: '#000000',
   icons: {
@@ -47,21 +47,21 @@ export const metadata = {
     type: 'website',
     locale: 'en_US',
     url: 'https://www.lumeoutdoor.com',
-    siteName: 'Lume Outdoor',
-    title: 'Lume Outdoor - Premium Outdoor Lighting Solutions',
+    siteName: 'Lume Outdoor Lighting',
+    title: 'Lume Outdoor Lighting | Landscape Lighting in Wichita, KS',
     description: 'Transform your outdoor space with professional landscape lighting. Expert design, installation, and maintenance in Wichita, KS.',
     images: [
       {
         url: '/Hero_photo.jpg',
         width: 1200,
         height: 630,
-        alt: 'Lume Outdoor - Professional Landscape Lighting',
+        alt: 'Lume Outdoor Lighting - Professional Landscape Lighting',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Lume Outdoor - Premium Outdoor Lighting Solutions',
+    title: 'Lume Outdoor Lighting | Landscape Lighting in Wichita, KS',
     description: 'Transform your outdoor space with professional landscape lighting. Expert design, installation, and maintenance in Wichita, KS.',
     images: ['/Hero_photo.jpg'],
   },

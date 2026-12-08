@@ -5,6 +5,7 @@ import PreviousWorkShowcase from '@/components/PreviousWorkShowcase';
 import ServiceProcess from '@/components/ServiceProcess';
 import HomeDeferredSections from '@/components/HomeDeferredSections';
 import { homeFaqs } from '@/lib/content';
+import { homepageBusinessSchema } from '@/lib/businessSchema';
 
 const heroBackground = '/projects/hero/lakefront-modern-hero.webp';
 
@@ -28,6 +29,10 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homepageBusinessSchema).replace(/</g, '\\u003c') }}
       />
       {/* Hero Section */}
       <section className="relative md:h-[calc(90vh+200px)] -mt-[200px] pt-[200px] flex items-end overflow-hidden bg-neutral-950">

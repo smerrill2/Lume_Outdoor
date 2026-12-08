@@ -3,19 +3,20 @@ import Link from 'next/link'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { blogPosts, getBlogPost } from '@/lib/blog'
 import { notFound } from 'next/navigation'
+import { localBusinessReference } from '@/lib/businessSchema'
 
 export async function generateMetadata({ params }) {
   const { slug } = await params
   const post = getBlogPost(slug)
 
   if (!post) {
-    return { title: 'Article Not Found | Lume Outdoor' }
+    return { title: 'Article Not Found | Lume Outdoor Lighting' }
   }
 
   const url = `https://www.lumeoutdoor.com/blog/${post.slug}`
 
   return {
-    title: `${post.title} | Lume Outdoor`,
+    title: `${post.title} | Lume Outdoor Lighting`,
     description: post.excerpt,
     alternates: { canonical: url },
     openGraph: {
@@ -59,11 +60,7 @@ export default async function BlogPostPage({ params }) {
       '@type': 'Person',
       name: post.author,
     },
-    publisher: {
-      '@type': 'Organization',
-      name: 'Lume Outdoor',
-      url: 'https://www.lumeoutdoor.com',
-    },
+    publisher: localBusinessReference,
     mainEntityOfPage: `https://www.lumeoutdoor.com/blog/${post.slug}`,
   }
 

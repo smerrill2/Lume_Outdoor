@@ -17,7 +17,7 @@ export async function generateMetadata({ params }) {
     title: `${project.title} - Project Case Study`,
     description: project.overview,
     openGraph: {
-      title: `${project.title} - Project Case Study | Lume Outdoor`,
+      title: `${project.title} - Project Case Study | Lume Outdoor Lighting`,
       description: project.overview,
       images: project.gallery?.[0] ? [project.gallery[0]] : [],
     },

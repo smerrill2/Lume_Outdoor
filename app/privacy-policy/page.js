@@ -6,16 +6,16 @@ const POLICY_LAST_UPDATED_LABEL = 'December 7, 2026';
 const PRIVACY_CONTACT_EMAIL = 'Drake@lumeoutdoorlighting.com';
 
 export const metadata = {
-  title: 'Privacy Policy | Lume Outdoor',
+  title: 'Privacy Policy | Lume Outdoor Lighting',
   description:
-    'How Lume Outdoor collects, uses, and protects the information you share through our website, consultation forms, and Facebook and Instagram lead ads.',
+    'How Lume Outdoor Lighting collects, uses, and protects the information you share through our website, consultation forms, and Facebook and Instagram lead ads.',
   alternates: {
     canonical: `${SITE_ORIGIN}/privacy-policy`,
   },
   openGraph: {
-    title: 'Privacy Policy | Lume Outdoor',
+    title: 'Privacy Policy | Lume Outdoor Lighting',
     description:
-      'How Lume Outdoor collects, uses, and protects the information you share with us.',
+      'How Lume Outdoor Lighting collects, uses, and protects the information you share with us.',
     url: `${SITE_ORIGIN}/privacy-policy`,
   },
 };
@@ -53,7 +53,7 @@ export default function PrivacyPolicyPage() {
             Privacy <em className="italic font-normal">policy</em>
           </h1>
           <p className="text-base md:text-lg text-white/80 leading-relaxed max-w-xl">
-            What we collect when you reach out to Lume Outdoor, why we collect it, and how to ask us to change or
+            What we collect when you reach out to Lume Outdoor Lighting, why we collect it, and how to ask us to change or
             delete it.
           </p>
           <p className="mt-6 text-sm text-white/50">Last updated {POLICY_LAST_UPDATED_LABEL}</p>
@@ -64,7 +64,7 @@ export default function PrivacyPolicyPage() {
         <div className="max-w-3xl mx-auto px-6 md:px-12">
           <PolicySection heading="Who we are">
             <p>
-              Lume Outdoor (&ldquo;Lume,&rdquo; &ldquo;we,&rdquo; &ldquo;us&rdquo;) is an outdoor and landscape
+              Lume Outdoor Lighting (&ldquo;Lume,&rdquo; &ldquo;we,&rdquo; &ldquo;us&rdquo;) is an outdoor and landscape
               lighting company based in Wichita, Kansas. This policy covers lumeoutdoor.com, our consultation and
               quote request forms, and the lead forms we run on Facebook and Instagram. It explains what personal
               information we collect, how we use it, and the choices you have.
@@ -139,7 +139,7 @@ export default function PrivacyPolicyPage() {
             <p>
               Some of our ads on Facebook and Instagram include a form you can fill out without leaving the app. When
               you submit one of these forms, Meta Platforms, Inc. shares the information you entered, such as your
-              name, email, phone number, and your answers to the form questions, with Lume Outdoor.
+              name, email, phone number, and your answers to the form questions, with Lume Outdoor Lighting.
             </p>
             <p>
               We use that information only to contact you about your outdoor lighting request, as described in this
@@ -251,7 +251,7 @@ export default function PrivacyPolicyPage() {
           <PolicySection heading="Contact us">
             <p>Questions about this policy or your information? Reach out:</p>
             <address className="not-italic space-y-1">
-              <p className="font-semibold text-gray-900">Lume Outdoor</p>
+              <p className="font-semibold text-gray-900">Lume Outdoor Lighting</p>
               <p>Wichita, Kansas</p>
               <p>
                 <a href={`mailto:${PRIVACY_CONTACT_EMAIL}`} className={inlineLinkClassName}>

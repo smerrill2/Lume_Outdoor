@@ -39,7 +39,7 @@ const Footer = () => {
         <div className="grid md:grid-cols-12 gap-8 md:gap-12 pb-12 md:pb-16 border-b border-white/10">
           <div className="md:col-span-5">
             <Link href="/" className="inline-block hover:opacity-80 transition-opacity duration-300">
-              <img src="/lume-logo-white.svg" alt="Lume Outdoor" className="h-14 md:h-16 w-auto" />
+              <img src="/lume-logo-white.svg" alt="Lume Outdoor Lighting" className="h-14 md:h-16 w-auto" />
             </Link>
           </div>
           <div className="md:col-span-7 flex flex-col md:flex-row md:items-end md:justify-between gap-8">
@@ -116,7 +116,7 @@ const Footer = () => {
 
         {/* Bottom bar */}
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-sm text-white/45">
-          <p>&copy; {currentYear} Lume Outdoor. Brightening nights since 2020.</p>
+          <p>&copy; {currentYear} Lume Outdoor Lighting. Brightening nights since 2020.</p>
           <div className="flex items-center gap-6">
             <Link href="/privacy-policy" className="hover:text-white transition-colors duration-300">Privacy Policy</Link>
             <a href="#" className="hover:text-white transition-colors duration-300">Terms of Service</a>

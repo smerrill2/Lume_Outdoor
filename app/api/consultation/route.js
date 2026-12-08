@@ -382,7 +382,7 @@ export async function POST(request) {
       from: SENDER_ADDRESS,
       to: contactInfo.email,
       replyTo: LEAD_INBOX_ADDRESS,
-      subject: 'Your Lume Outdoor Consultation Summary',
+      subject: 'Your Lume Outdoor Lighting Consultation Summary',
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
           <h2 style="color: ${BRAND_GREEN};">Thank you, ${customerName}!</h2>

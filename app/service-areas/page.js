@@ -5,14 +5,14 @@ import { serviceAreaTowns } from '@/lib/serviceAreas';
 const SITE_ORIGIN = 'https://www.lumeoutdoor.com';
 
 export const metadata = {
-  title: 'Service Areas - Landscape Lighting Around Wichita, KS | Lume Outdoor',
+  title: 'Service Areas - Landscape Lighting Around Wichita, KS | Lume Outdoor Lighting',
   description:
-    'Lume Outdoor designs, installs and repairs landscape lighting in Wichita, Andover, Derby, Maize, Goddard, Newton, El Dorado, Augusta, Hutchinson and nearby Kansas towns.',
+    'Lume Outdoor Lighting designs, installs and repairs landscape lighting in Wichita, Andover, Derby, Maize, Goddard, Newton, El Dorado, Augusta, Hutchinson and nearby Kansas towns.',
   alternates: {
     canonical: `${SITE_ORIGIN}/service-areas`,
   },
   openGraph: {
-    title: 'Service Areas - Landscape Lighting Around Wichita, KS | Lume Outdoor',
+    title: 'Service Areas - Landscape Lighting Around Wichita, KS | Lume Outdoor Lighting',
     description:
       'Landscape lighting design, installation and repair across the Wichita metro and surrounding Kansas towns.',
     url: `${SITE_ORIGIN}/service-areas`,
@@ -28,7 +28,7 @@ export default function ServiceAreasIndexPage() {
             Where we <em className="italic font-normal">work</em>
           </h1>
           <p className="text-base md:text-lg text-white/80 leading-relaxed max-w-xl">
-            Lume Outdoor is based in Wichita and lights homes across the metro and the towns around it. Pick your town
+            Lume Outdoor Lighting is based in Wichita and lights homes across the metro and the towns around it. Pick your town
             to see how we work there.
           </p>
         </div>

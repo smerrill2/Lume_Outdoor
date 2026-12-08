@@ -4,14 +4,14 @@ import { ArrowRight } from 'lucide-react'
 import { blogPosts } from '@/lib/blog'
 
 export const metadata = {
-  title: 'Outdoor Lighting Guides & Ideas | Lume Outdoor',
+  title: 'Outdoor Lighting Guides & Ideas | Lume Outdoor Lighting',
   description:
-    'Practical outdoor lighting advice from Lume Outdoor, including fixture guides, design notes, and ideas for Wichita-area homes.',
+    'Practical outdoor lighting advice from Lume Outdoor Lighting, including fixture guides, design notes, and ideas for Wichita-area homes.',
   alternates: {
     canonical: 'https://www.lumeoutdoor.com/blog',
   },
   openGraph: {
-    title: 'Outdoor Lighting Guides & Ideas | Lume Outdoor',
+    title: 'Outdoor Lighting Guides & Ideas | Lume Outdoor Lighting',
     description:
       'Straightforward outdoor lighting advice from the team that designs and installs it.',
     url: 'https://www.lumeoutdoor.com/blog',

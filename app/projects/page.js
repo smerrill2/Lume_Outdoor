@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { projects } from '@/lib/content';
 
 export const metadata = {
-  title: 'Our Projects - Lume Outdoor',
+  title: 'Our Projects | Lume Outdoor Lighting',
   description: 'Explore our portfolio of outdoor lighting projects and see how we transform properties with custom lighting solutions.',
 };
 

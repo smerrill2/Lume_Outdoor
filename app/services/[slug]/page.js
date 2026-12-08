@@ -1,6 +1,7 @@
 import React from 'react';
 import ServicePage from '@/components/ServicePage';
 import { serviceData } from '@/lib/content';
+import { localBusinessReference } from '@/lib/businessSchema';
 import { notFound } from 'next/navigation';
 
 export async function generateMetadata({ params }) {
@@ -14,13 +15,13 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    title: service.seoTitle || `${service.title} - Professional Installation`,
+    title: service.seoTitle || `${service.title} - Professional Installation | Lume Outdoor Lighting`,
     description: service.seoDescription || service.description,
     alternates: {
       canonical: `https://www.lumeoutdoor.com/services/${slug}`,
     },
     openGraph: {
-      title: service.seoTitle || `${service.title} - Professional Installation | Lume Outdoor`,
+      title: service.seoTitle || `${service.title} - Professional Installation | Lume Outdoor Lighting`,
       description: service.seoDescription || service.description,
       url: `https://www.lumeoutdoor.com/services/${slug}`,
     },
@@ -49,12 +50,7 @@ export default async function ServiceDetailPage({ params }) {
         name: 'Kansas',
       },
     },
-    provider: {
-      '@type': 'LocalBusiness',
-      name: 'Lume Outdoor',
-      url: 'https://www.lumeoutdoor.com',
-      telephone: '+1-316-655-1270',
-    },
+    provider: localBusinessReference,
   };
   const faqSchema = service.faqs?.length
     ? {

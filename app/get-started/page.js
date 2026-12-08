@@ -137,7 +137,7 @@ export default function PMaxLandingPage() {
       {/* Minimal Top Bar */}
       <div className="bg-neutral-950 text-white py-3 px-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
-          <Image src="/LogoLume.svg" alt="Lume Outdoor" width={120} height={40} className="invert" />
+          <Image src="/LogoLume.svg" alt="Lume Outdoor Lighting" width={120} height={40} className="invert" />
           <a
             href="tel:+13166551270"
             className="flex items-center gap-2 text-sm font-medium hover:text-orange-400 transition-colors"
